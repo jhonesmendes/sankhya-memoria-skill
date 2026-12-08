@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Descomente para não versionar a Central de Ajuda baixada (ela pode ser baixada de novo com o scraper.py):
+# wikipedia-erp/wiki/
